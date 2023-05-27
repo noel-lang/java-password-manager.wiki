@@ -2,6 +2,14 @@
 
 | Bezeichnung | Pfad | Payload |
 |-------------|------|---------|
+| User Registration | POST /api/v1.0/users/ | `{ "username": "user1", "hashedPassword": "abc123", "salt": "xyz789" }` |
+| User Authentication | POST /api/v1.0/users/authenticate | `{ "username": "user1", "hashedPassword": "abc123" }` |
+| Add a new Password | POST /api/v1.0/passwords | `{ "service": "example.com", "encryptedPassword": "def456" }` |
+| Get all Passwords | GET /api/v1.0/passwords | |
+| Get a specific Password | GET /api/v1.0/passwords/{passwordId} | |
+| Update a Password | PUT /api/v1.0/passwords/{passwordId} | `{ "encryptedPassword": "ghi789" }` |
+| Delete a Password | DELETE /api/v1.0/passwords/{passwordId} | |
+| Get User Activity Log | GET /api/v1.0/users/activity | |
 
 ### Neues Passwort anlegen
 
