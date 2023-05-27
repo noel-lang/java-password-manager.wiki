@@ -7,7 +7,7 @@
 | Add a new Password | POST /api/v1.0/passwords | `{ "service": "example.com", "encryptedPassword": "def456" }` |
 | Get all Passwords | GET /api/v1.0/passwords | |
 | Get a specific Password | GET /api/v1.0/passwords/{passwordId} | |
-| Update a Password | PUT /api/v1.0/passwords/{passwordId} | `{ "encryptedPassword": "ghi789" }` |
+| Update a Password | PATCH /api/v1.0/passwords/{passwordId} | `{ "encryptedPassword": "ghi789" }` |
 | Delete a Password | DELETE /api/v1.0/passwords/{passwordId} | |
 | Get User Activity Log | GET /api/v1.0/users/activity | |
 
