@@ -1,3 +1,8 @@
+### API Overview
+
+| Bezeichnung | Pfad | Payload |
+|-------------|------|---------|
+
 ### Neues Passwort anlegen
 
 ```mermaid
